@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Daily Weather App</title>
+</head>
+<body>
+
+    <h1>Daily Weather Updates</h1>
+
+    <div id="Weather">
+        <input type="text" id="cityInput" placeholder="Enter city name">
+
+        <button id="searchBtn">Search</button>
+        <button id="clearBtn">Clear</button>
+        <button id="historyBtn">History</button>
+
+    </div>
+
+    <div id="historyContainer" class="history-container"></div>
+
+    
+    <div class="app-container">
+        <div class="weather-wrapper">
+            <div id="weatherContainer"></div>
+            <div id="spinner" class="spinner hidden"></div>
+        </div>
+    </div>
+
+<script src="app.js"></script>
+</body>
+</html>
